@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+    /* Fonts */
+    --font-display: 'Instrument Serif', Georgia, serif;
+    --font-sans: 'Satoshi', system-ui, -apple-system, sans-serif;
+    --font-mono: 'Geist Mono', ui-monospace, monospace;
+
+    /* Colors */
+    --color-fg0: #ffffff;
+    --color-fg1: #bba0ff;
+    --color-fg2: #ffb7ff;
+    --color-bg0: #050608;
+    --color-bg1: #ffe9f5;
+}
+
+body {
+    @apply bg-bg0 text-fg0 text-base font-sans;
+}
+a {
+    @apply text-fg1;
+}
+a:hover {
+    @apply text-fg2;
+}

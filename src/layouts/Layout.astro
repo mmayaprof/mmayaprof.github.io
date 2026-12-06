@@ -1,0 +1,40 @@
+---
+import '/src/styles/global.css'
+import { Icon } from 'astro-icon/components';
+---
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.gif" />
+		<title>Amaya Boyd - Creative Coder</title>
+	</head>
+	<body class="py-2 px-4">
+		<header class="flex justify-between text-lg">
+			<h1>Amaya Boyd</h1>
+			<nav>
+				<ul class="flex gap-6">
+					<li><a href="home">Home</a></li>
+					<li><a href="about">About</a></li>
+					<li><a href="projects">Projects</a></li>
+					<li><a href="blog">Blog</a></li>
+					<li><a href="contact">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+		<main>
+			<slot/>
+		</main>
+		<footer class="text-center py-6">
+			<ul class="flex gap-8 justify-center text-3xl">
+				<a href="https://www.linkedin.com/in/mmayaprof/" target="_blank" rel="noopener noreferrer"><Icon name="fa6-brands:linkedin" /></a>
+				<a href="https://github.com/mmayaprof/" target="_blank" rel="noopener noreferrer"><Icon name="fa6-brands:github" /></a>
+				<a href="mailto: mmayaprof@protonmail.com"><Icon name="fa6-solid:envelope" /></a>
+			</ul>
+			<!-- cute drawing -->
+		</footer>
+		<!-- cute floating drawings -->
+		<!-- nice animations -->
+	</body>
+</html>
